@@ -14,7 +14,7 @@ It turns out those two frameworks can't be mixed in one html page. Therefore the
 * actdocs/templates/ui_bootstrap4, so far only called from actdocs/static/index.html
 * actdocs/templates/ui, called from all standard templates
 
-They each call their own menu bar definition (actdocs/templates/menu_bootstrap4 and actdocs/templates/menu), caling a number of individual menus (actdocs/templates/menus/user etc.). In the individual menus, the difference between the two frameworks is hidden by setting variables in actdocs/templates/menus/bootstrap_v3_v4_adaptor.
+They each call their own menu bar definition (actdocs/templates/menu_bootstrap4 and actdocs/templates/menu), which in turn call a number of individual menus (actdocs/templates/menus/user etc.). In the individual menus, the difference between the two frameworks is hidden by setting variables in actdocs/templates/menus/bootstrap_v3_v4_adaptor.
 
 ## Changing menus
 
