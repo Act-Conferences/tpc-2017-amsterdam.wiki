@@ -25,5 +25,5 @@ They each call their own menu bar definition (actdocs/templates/menu_bootstrap4 
 
 The blocks on the front page come more or less straight from Mobirise. Each block was copied to a separate template file in actdocs/templates/section/SECTIONNAME. Each block is called by a line [% PROCESS sections/SECTIONNAME %] in actdocs/static/index.html.
 
-So, obviously to add a section, create a block in mobirise, find corresponding section in index.html generated and follow same steps. Each section has an id attribute in the first line and links to the id of the following section in a <div class="mbr-arrow mbr-arrow-floating ... >. IDs and linking sequence need to be adapted as desired.
+So, obviously to add a section, create a block in mobirise, find corresponding section in index.html generated and follow same steps. Each section has an id attribute in the first line and links to the id of the following section in a \<div class="mbr-arrow mbr-arrow-floating ... \>. IDs and linking sequence need to be adapted as desired.
 
