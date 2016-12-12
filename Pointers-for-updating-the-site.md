@@ -18,8 +18,8 @@ They each call their own menu bar definition (actdocs/templates/menu_bootstrap4 
 
 ## Changing menus
 
-* to change menu options in existing menus, only a single file actdocs/templates/menus/MENUNAME needs to be modified (following the example of existing menus)
-* to change the selection of menus modify both actdocs/templates/menu_bootstrap4 and actdocs/templates/menu
+* To change menu options in existing menus, only a single file actdocs/templates/menus/MENUNAME needs to be modified (following the example of existing menus)
+* To change the selection of menus modify both actdocs/templates/menu_bootstrap4 and actdocs/templates/menu
 
 ## Adding sections to front page
 
