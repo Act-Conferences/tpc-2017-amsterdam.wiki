@@ -1,0 +1,13 @@
+### Done with significant modifications:
+
+  * http://test.mongueurs.net/tpc-2017-amsterdam/login
+  * http://test.mongueurs.net/tpc-2017-amsterdam/change
+
+### Done, without needing modifications:
+
+  * http://test.mongueurs.net/tpc-2017-amsterdam/logout
+  * http://test.mongueurs.net/tpc-2017-amsterdam/main
+
+## Differences between v3.x and v4.x:
+
+https://v4-alpha.getbootstrap.com/migration/
