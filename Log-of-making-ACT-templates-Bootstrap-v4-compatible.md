@@ -10,8 +10,10 @@
 
 ### Done, without needing modifications:
 
-  * http://test.mongueurs.net/tpc-2017-amsterdam/logout
-  * http://test.mongueurs.net/tpc-2017-amsterdam/main
+* http://test.mongueurs.net/tpc-2017-amsterdam/logout
+  * [actdocs/templates/logout](blob/master/actdocs/templates/logout)
+* http://test.mongueurs.net/tpc-2017-amsterdam/main
+  * [actdocs/templates/user/main](../blob/master/actdocs/templates/user/main)
 
 ## Differences between v3.x and v4.x:
 
