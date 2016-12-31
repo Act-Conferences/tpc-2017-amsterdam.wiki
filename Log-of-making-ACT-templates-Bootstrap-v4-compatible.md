@@ -3,7 +3,7 @@
 * http://test.mongueurs.net/tpc-2017-amsterdam/login
   * [actdocs/templates/login](blob/master/actdocs/templates/login)
 * http://test.mongueurs.net/tpc-2017-amsterdam/change
-  * [actdocs/templates/user/changes](blob/master/actdocs/templates/user/changes)
+  * [actdocs/templates/user/changes](../blob/master/actdocs/templates/user/changes)
 
 ### Done, without needing modifications:
 
