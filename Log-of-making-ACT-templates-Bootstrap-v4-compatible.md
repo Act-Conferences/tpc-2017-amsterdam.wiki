@@ -1,6 +1,7 @@
 ### Done with significant modifications:
 
   * http://test.mongueurs.net/tpc-2017-amsterdam/login
+    ** [actdocs/templates/login](blob/master/actdocs/templates/login)
   * http://test.mongueurs.net/tpc-2017-amsterdam/change
 
 ### Done, without needing modifications:
